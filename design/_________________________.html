@@ -1,0 +1,403 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فراموشی رمز عبور — TEAMUP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fa67401a44e1f9ec===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'surface': '#101114',
+        'on-surface': '#F4F5F7',
+        'surface-secondary': '#17191E',
+        'on-surface-secondary': '#A1A6B0',
+        'surface-card': '#1D2026',
+        'on-surface-card': '#F4F5F7',
+        'surface-elevated': '#252932',
+        'on-surface-elevated': '#F4F5F7',
+        'muted': '#747B87',
+        'outline': '#30343D',
+        'primary': '#E8A34A',
+        'on-primary': '#101114',
+        'primary-container': '#2B1F10',
+        'on-primary-container': '#E8A34A',
+        'secondary': '#A9B0BC',
+        'on-secondary': '#101114',
+        'secondary-container': '#252932',
+        'on-secondary-container': '#F4F5F7',
+        'success': '#49B784',
+        'on-success': '#101114',
+        'success-container': '#162A22',
+        'on-success-container': '#49B784',
+        'error': '#E36B6B',
+        'on-error': '#101114',
+        'error-container': '#2E1A1C',
+        'on-error-container': '#E36B6B',
+        'warning': '#E6B45E',
+        'on-warning': '#101114',
+        'warning-container': '#2D2415',
+        'on-warning-container': '#E6B45E',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Vazirmatn"', '"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Vazirmatn"', '"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Vazirmatn"', '"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Vazirmatn"', '"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Vazirmatn:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body,
+    html[dir="rtl"] .font-headline,
+    html[dir="rtl"] .font-title,
+    html[dir="rtl"] .font-label,
+    html[dir="rtl"] .font-body { font-family: "Vazirmatn", "Plus Jakarta Sans", sans-serif; }
+    /* Youthful Gaming Energy Polish */
+    .bg-primary {
+      box-shadow: 0 6px 20px -6px rgba(232, 163, 74, 0.55);
+    }
+    .bg-primary:hover {
+      box-shadow: 0 8px 24px -4px rgba(232, 163, 74, 0.72);
+      transform: translateY(-1px);
+    }
+    article[data-component-id="card-action"] {
+      transition: transform 160ms ease-out, border-color 160ms ease-out, box-shadow 160ms ease-out;
+    }
+    article[data-component-id="card-action"]:hover {
+      transform: translateY(-2px);
+      border-color: rgba(232, 163, 74, 0.55);
+      box-shadow: 0 10px 28px -10px rgba(0, 0, 0, 0.65);
+    }
+    .teamup-hero-glow {
+      background-image: radial-gradient(circle at 12% 18%, rgba(232, 163, 74, 0.14), transparent 48%),
+                        radial-gradient(circle at 88% 82%, rgba(73, 183, 132, 0.08), transparent 42%);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col justify-between bg-surface text-on-surface">
+
+    <!-- Minimal Auth Top Bar -->
+    <header class="h-16 px-gutter-lg border-b border-outline bg-surface-secondary flex items-center justify-between gap-gutter-md">
+      <a href="../main-dashboard/MainDashboard.html" class="flex items-center rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDJdnnuVvNlP2hm9O8brDHd8iz3uPeLYKcxce2w9Vql_IAZDbMbbCKM8Hv1f1jibvnXGlzPL6NCcdd0u4D3DMot2sGkkn433E9WUcW32FTXAyThIa6SvZV4kncgafGiUCru8UZQUKvC7Ezkcyj3CV-slxahZvdveciZQkF-4vPvpa0AMje2VrCX9g0AcvPosE7K0tmZ2lO-qOdRlRsAz5uHJ9-XhTqUpbF3QPKC3dZuWc1LUYgJR0CpAA" alt="TEAMUP — هم‌تیمی خودت را پیدا کن" class="h-9 w-auto object-contain rounded-sm" data-stitch-original-src="a674eec232f8d468===../../uploads/teamup-fcf4bc.png">
+      </a>
+
+      <div class="flex items-center gap-gutter-sm">
+        <div class="inline-flex items-center p-gutter-xs rounded bg-surface border border-outline" role="group" aria-label="زبان">
+          <button type="button" id="lang-fa" onclick="setLang(&#39;fa&#39;)" class="px-gutter-sm py-gutter-xs rounded-sm bg-surface-elevated text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">فا</span>
+          </button>
+          <button type="button" id="lang-en" onclick="setLang(&#39;en&#39;)" class="px-gutter-sm py-gutter-xs rounded-sm bg-transparent text-on-surface-secondary hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">EN</span>
+          </button>
+        </div>
+
+        <a href="../main-dashboard/MainDashboard.html" class="px-gutter-md py-gutter-xs rounded bg-surface-elevated text-on-surface border border-outline hover:border-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-md" class="font-label text-label-md">ورود به حساب</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Centered Forgot Password Card -->
+    <main class="flex-1 teamup-hero-glow flex items-center justify-center p-gutter-lg">
+      <div class="w-full max-w-[480px] flex flex-col gap-gutter-lg">
+
+        <!-- Step 1: Request Reset Email -->
+        <section id="fp-step-1" aria-labelledby="fp1-title" class="bg-surface-card border border-outline rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+          <header class="flex flex-col gap-gutter-xs">
+            <div class="w-11 h-11 rounded-md bg-primary-container text-on-primary-container border border-outline flex items-center justify-center mb-gutter-xs">
+              <span class="material-symbols-outlined text-[22px]" aria-hidden="true">lock_reset</span>
+            </div>
+            <h1 id="fp1-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">فراموشی رمز عبور</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-secondary text-balance">
+              ایمیل ثبت‌شده حساب خود را وارد کنید تا کد تایید بازیابی رمز عبور برای شما ارسال شود.
+            </p>
+          </header>
+
+          <form onsubmit="sendResetCode(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">ایمیل حساب کاربری</span>
+              <input id="fp-email" type="email" required placeholder="ariak.gg@gmail.com" class="w-full min-h-[40px] px-gutter-md py-gutter-sm rounded bg-surface-secondary text-on-surface border border-outline placeholder:text-on-surface-secondary focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+            </label>
+
+            <button type="submit" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded bg-primary text-on-primary inline-flex items-center justify-center gap-gutter-xs hover:opacity-90 transition-opacity duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-surface-card">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">ارسال کد بازیابی</span>
+            </button>
+          </form>
+
+          <footer class="pt-gutter-md border-t border-outline flex items-center justify-between gap-gutter-sm">
+            <a href="../main-dashboard/MainDashboard.html" class="inline-flex items-center gap-gutter-xs text-on-surface-secondary hover:text-on-surface transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">بازگشت به صفحه ورود</span>
+            </a>
+            <a href="../auth-signup/AuthSignup.html" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">ساخت حساب جدید</a>
+          </footer>
+        </section>
+
+        <!-- Step 2: Verify Code & Set New Password -->
+        <section id="fp-step-2" aria-labelledby="fp2-title" hidden class="bg-surface-card border border-outline rounded-lg p-gutter-xl flex flex-col gap-gutter-lg">
+          <header class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">مرحله ۲ از ۲</span>
+            <h1 id="fp2-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">تایید کد و رمز جدید</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-secondary text-balance">
+              کد ۶ رقمی ارسال‌شده به ایمیل <span id="fp-email-display" class="text-on-surface">ariak.gg@gmail.com</span> را وارد کرده و رمز جدید بسازید.
+            </p>
+          </header>
+
+          <form onsubmit="submitNewPassword(event)" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">کد تایید ۶ رقمی</span>
+              <input id="fp-code" type="text" required minlength="6" maxlength="6" inputmode="numeric" placeholder="۱۲۳۴۵۶" class="w-full min-h-[40px] px-gutter-md py-gutter-sm rounded bg-surface-secondary text-on-surface border border-outline placeholder:text-on-surface-secondary focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none tabular-nums">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">رمز عبور جدید</span>
+              <div class="relative flex items-center">
+                <input id="fp-new-pass" type="password" required minlength="8" autocomplete="new-password" placeholder="حداقل ۸ کاراکتر" class="w-full min-h-[40px] ps-gutter-md pe-10 py-gutter-sm rounded bg-surface-secondary text-on-surface border border-outline placeholder:text-on-surface-secondary focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                <button type="button" onclick="togglePass(&#39;fp-new-pass&#39;)" aria-label="نمایش رمز عبور" class="absolute end-3 text-on-surface-secondary hover:text-on-surface">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">تکرار رمز عبور جدید</span>
+              <div class="relative flex items-center">
+                <input id="fp-confirm-pass" type="password" required minlength="8" autocomplete="new-password" placeholder="رمز عبور جدید را دوباره وارد کنید" class="w-full min-h-[40px] ps-gutter-md pe-10 py-gutter-sm rounded bg-surface-secondary text-on-surface border border-outline placeholder:text-on-surface-secondary focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none">
+                <button type="button" onclick="togglePass(&#39;fp-confirm-pass&#39;)" aria-label="نمایش تکرار رمز عبور" class="absolute end-3 text-on-surface-secondary hover:text-on-surface">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">visibility</span>
+                </button>
+              </div>
+              <span id="fp-pass-error" role="alert" hidden data-design-text-token="body-sm" class="font-body text-body-sm text-error">رمز عبور و تکرار آن یکسان نیستند.</span>
+            </label>
+
+            <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+              <button type="button" onclick="showFpStep(1)" class="min-h-[40px] px-gutter-md py-gutter-sm rounded bg-surface-elevated text-on-surface border border-outline hover:bg-surface-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-md" class="font-label text-label-md">تغییر ایمیل</span>
+              </button>
+              <button type="submit" class="flex-1 min-h-[40px] px-gutter-md py-gutter-sm rounded bg-primary text-on-primary hover:opacity-90 transition-opacity duration-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">تغییر رمز عبور</span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- Step 3: Reset Success -->
+        <section id="fp-step-3" aria-labelledby="fp3-title" hidden class="bg-surface-card border border-outline rounded-lg p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+          <div class="w-12 h-12 rounded-full bg-success-container text-on-success-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px]" aria-hidden="true">check_circle</span>
+          </div>
+          <h1 id="fp3-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">رمز عبور تغییر کرد</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-secondary text-balance">
+            رمز عبور جدید شما با موفقیت ثبت شد. اکنون می‌توانید وارد حساب TEAMUP خود شوید.
+          </p>
+          <a href="../main-dashboard/MainDashboard.html" class="w-full min-h-[44px] px-gutter-md py-gutter-sm rounded bg-primary text-on-primary inline-flex items-center justify-center hover:opacity-90 transition-opacity duration-state-change mt-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">ورود به حساب کاربری</span>
+          </a>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="py-gutter-md px-gutter-lg border-t border-outline bg-surface-secondary flex flex-wrap items-center justify-between gap-gutter-sm">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-secondary">TEAMUP · پلتفرم تخصصی یافتن هم‌تیمی گیمینگ</span>
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-secondary">پشتیبانی از COD Mobile و Counter-Strike 2</span>
+    </footer>
+
+  </div>
+
+  <script>
+    function showFpStep(step) {
+      for (var i = 1; i <= 3; i++) {
+        var el = document.getElementById('fp-step-' + i);
+        if (i === step) el.removeAttribute('hidden');
+        else el.setAttribute('hidden', '');
+      }
+    }
+
+    function sendResetCode(e) {
+      e.preventDefault();
+      var email = document.getElementById('fp-email').value || 'ariak.gg@gmail.com';
+      document.getElementById('fp-email-display').textContent = email;
+      showFpStep(2);
+    }
+
+    function submitNewPassword(e) {
+      e.preventDefault();
+      var p1 = document.getElementById('fp-new-pass').value;
+      var p2 = document.getElementById('fp-confirm-pass').value;
+      var err = document.getElementById('fp-pass-error');
+      if (p1 !== p2) {
+        err.removeAttribute('hidden');
+        return;
+      }
+      err.setAttribute('hidden', '');
+      showFpStep(3);
+    }
+
+    function togglePass(id) {
+      var input = document.getElementById(id);
+      input.type = input.type === 'password' ? 'text' : 'password';
+    }
+
+    function setLang(lang) {
+      var html = document.documentElement;
+      var enBtn = document.getElementById('lang-en');
+      var faBtn = document.getElementById('lang-fa');
+      if (lang === 'fa') {
+        html.setAttribute('lang', 'fa'); html.setAttribute('dir', 'rtl');
+        faBtn.className = 'px-gutter-sm py-gutter-xs rounded-sm bg-surface-elevated text-on-surface transition-colors duration-state-change';
+        enBtn.className = 'px-gutter-sm py-gutter-xs rounded-sm bg-transparent text-on-surface-secondary hover:text-on-surface transition-colors duration-state-change';
+      } else {
+        html.setAttribute('lang', 'en'); html.setAttribute('dir', 'ltr');
+        enBtn.className = 'px-gutter-sm py-gutter-xs rounded-sm bg-surface-elevated text-on-surface transition-colors duration-state-change';
+        faBtn.className = 'px-gutter-sm py-gutter-xs rounded-sm bg-transparent text-on-surface-secondary hover:text-on-surface transition-colors duration-state-change';
+      }
+    }
+  </script>
+  <script>
+    (function() {
+      const TEAMUP_DICT = {"(رهبر)": "(Leader)", "COD M · لجندری · تاکتیکال": "COD M · Legendary · Tactical", "COD M · لجندری · راشر": "COD M · Legendary · Rusher", "COD M · مستر ۴ · اسنایپر": "COD M · Master IV · Sniper", "COD M · گرندمستر ۵ · ساپورت": "COD M · Grand Master V · Support", "COD Mobile · رنک لجندری · تاکتیکال": "COD Mobile · Legendary · Tactical", "COD Mobile · رنک لجندری · راشر": "COD Mobile · Legendary · Rusher", "COD Mobile · سرور خاورمیانه · رنکد شبانه": "COD Mobile · Middle East · Night Ranked", "COD Mobile · لجندری · اسنایپر": "COD Mobile · Legendary · Sniper", "COD Mobile · گرندمستر · راشر": "COD Mobile · Grand Master · Rusher", "COD Mobile · گرندمستر ۵ · ساپورت": "COD Mobile · Grand Master V · Support", "CS2 · ۱۹,۴۰۰ پریمیر · AWPer": "CS2 · 19,400 Premier · AWPer", "Counter-Strike 2 · ۱۹,۰۰۰+ پریمیر · رهبر: Nima_CS": "Counter-Strike 2 · 19,000+ Premier · Leader: Nima_CS", "Kaveh_GG · ۲۱:۴۵": "Kaveh_GG · 21:45", "Kaveh_GG: ساعت ۲۲ آماده رنکد...": "Kaveh_GG: Ready for ranked at 22:00...", "ParsaOff · ۲۱:۳۰": "ParsaOff · 21:30", "TEAMUP · پلتفرم تخصصی یافتن هم‌تیمی گیمینگ": "TEAMUP · Competitive Gaming Teammate Platform", "TEAMUP · پلتفرم هم‌تیمی گیمینگ": "TEAMUP · Gaming Teammate Platform", "· رهبر تیم": "· Team Leader", "آ": "A", "آریا": "Aria", "آریا (AriaK)": "Aria (AriaK)", "آماده بازی": "Ready to Play", "آمار و نقش در COD Mobile": "COD Mobile Stats & Role", "آمار و نقش در Counter-Strike 2": "Counter-Strike 2 Stats & Role", "آنلاین": "Online", "ارسال": "Send", "ارسال درخواست": "Send Request", "ارسال پیام": "Send Message", "ارسال کد بازیابی": "Send Recovery Code", "ارسال گزارش": "Submit Report", "ارسال‌شده (۲)": "Sent (2)", "ارسال‌شده در ۲ ساعت پیش": "Sent 2 hours ago", "اسنایپر": "Sniper", "اسنایپر (Sniper)": "Sniper", "اسنایپر، راشر، ساپورت": "Sniper, Rusher, Support", "اسکواد ۵ نفره ثابت": "Fixed 5-Player Squad", "اطلاعات تیم": "Team Info", "اطلاعات حساب و پروفایل": "Account & Profile Info", "اعلان درخواست تیمی جدید": "New Team Request Alerts", "اعلان پیام‌های مستقیم": "Direct Message Alerts", "اعمال": "Apply", "امنیت و خروج از حساب": "Security & Sign Out", "انتخاب بازی اصلی": "Select Primary Game", "انتری فرگر": "Entry Fragger", "انصراف": "Cancel", "ایران · سرور خاورمیانه": "Iran · Middle East Server", "ایمیل": "Email", "ایمیل ثبت‌شده حساب خود را وارد کنید تا کد تایید بازیابی رمز عبور برای شما ارسال شود.": "Enter your registered email address to receive a password recovery code.", "ایمیل حساب کاربری": "Account Email", "بازه شبانه (۲۰–۰۲)": "Night Window (20–02)", "بازه شبانه · ۲۲:۰۰ تا ۰۲:۰۰": "Night Window · 22:00 to 02:00", "بازگشت به صفحه ورود": "Back to Login", "بازیکن رقابتی COD Mobile و CS2. تمرکز روی بازی تیمی، ارتباط دقیق در ویس و مچ‌های رنکد شبانه.": "Competitive COD Mobile & CS2 player. Focused on teamplay, clear voice comms, and nightly ranked matches.", "بازیکنان فعال اخیر": "Recently Active Players", "بازیکنان پیشنهادی": "Recommended Players", "برای اینکه سیستم تطبیق بهترین هم‌تیمی‌ها را به شما پیشنهاد دهد، بازی اصلی، رنک و نقش خود را مشخص کنید.": "Set your primary game, rank, and role so our matching system can recommend the best teammates.", "برای دسترسی به تیم‌ها، پیام‌ها و پیدا کردن هم‌تیمی جدید وارد حساب خود شوید.": "Sign in to access your teams, messages, and find new teammates.", "برای ساخت حساب امن در TEAMUP و جلوگیری از حساب‌های جعلی، ابتدا ایمیل خود را با سرویس گوگل تایید کنید.": "To create a verified TEAMUP account and prevent fake profiles, verify your email with Google first.", "بررسی خواهد کرد.": "soon.", "بستن": "Close", "بچه‌ها برای مچ اول مود Search & Destroy میریم، آریا اسنایپ برمی‌داره.": "Hey team, first match is Search & Destroy — Aria takes Sniper.", "تاکتیکال": "Tactical", "تاکتیکال (IGL)": "Tactical (IGL)", "تایید سریع و بدون نیاز به کد پیامکی": "Fast verification without SMS codes", "تایید و ادامه با حساب گوگل": "Verify & Continue with Google", "تایید کد و رمز جدید": "Verify Code & New Password", "تایید گوگل": "Google Verify", "تاییدشده": "Accepted", "تاییدشده (۲)": "Accepted (2)", "ترجیح بازی": "Game Preference", "ترک تیم": "Leave Team", "تطبیق بر اساس رنک، نقش و زمان بازی": "Matched by rank, role, and play schedule", "تغییر ایمیل": "Change Email", "تغییر رمز عبور": "Change Password", "تغییر رمز عبور یا خروج از نشست فعلی TEAMUP.": "Change your password or sign out of your current TEAMUP session.", "تنظیم نام کاربری و رمز عبور": "Set Username & Password", "تنظیمات": "Settings", "تنظیمات حساب": "Account Settings", "تنظیمات — TEAMUP": "Settings — TEAMUP", "توضیحات کوتاه": "Short Description", "تکرار رمز عبور": "Confirm Password", "تکرار رمز عبور جدید": "Confirm New Password", "تکمیل بعدی": "Continue", "تکمیل پروفایل": "Complete Profile", "تکمیل پروفایل گیمینگ": "Complete Gaming Profile", "تیم بررسی TEAMUP این مورد را با کد پیگیری": "TEAMUP moderation will review this under tracking ID", "تیم فعلی من · COD Mobile": "My Current Team · COD Mobile", "تیم‌های من": "My Teams", "تیم‌های من — TEAMUP": "My Teams — TEAMUP", "ثبت و رفتن به تکمیل پروفایل": "Save & Complete Profile", "ثبت گزارش": "Submit Report", "جایگاه خالی · راشر دوم": "Open Slot · Second Rusher", "جایگاه خالی · راشر دوم (نیازمند رنک گرندمستر به بالا)": "Open Slot · Second Rusher (Grand Master+)", "جذب بازیکن": "Recruit", "جستجو": "Search", "جستجو و فیلتر هم‌تیمی‌های مناسب بر اساس رنک، نقش، زمان بازی و وضعیت میکروفون": "Search and filter compatible teammates by rank, role, schedule, and mic status", "حداقل ۳ کاراکتر انگلیسی، عدد یا آندرلاین.": "Minimum 3 letters, numbers, or underscores.", "حذف عضو": "Remove Member", "حریم خصوصی و اعلان‌ها": "Privacy & Notifications", "حساب کاربری با موفقیت ساخته شد": "Account Created Successfully", "خانه": "Home", "خروج از حساب": "Sign Out", "خطای فنی": "Technical Bug", "خوش آمدی، آریا": "Welcome back, Aria", "داشبورد اصلی — TEAMUP": "Main Dashboard — TEAMUP", "در انتظار پاسخ": "Pending", "در حال بازی": "In-Game", "درخواست پیوستن به اسکواد Obsidian Five برای مچ‌های Search & Destroy.": "Requesting to join Obsidian Five squad for Search & Destroy matches.", "درخواست‌های دریافتی": "Incoming Requests", "درخواست‌های من": "My Requests", "درخواست‌های من — TEAMUP": "My Requests — TEAMUP", "دریافت هشدار هنگام ارسال درخواست همکاری یا دعوت به تیم.": "Receive alerts when someone sends a team request or invite.", "دریافتی (۲)": "Incoming (2)", "دعوت عضو": "Invite Member", "دکمه گزارش خطا یا رفتار نادرست — TEAMUP": "Report Bug or Misconduct — TEAMUP", "دیروز": "Yesterday", "دیسکورد": "Discord", "ذخیره تغییرات": "Save Changes", "ذخیره و ورود به پروفایل": "Save & Go to Profile", "را وارد کرده و رمز جدید بسازید.": "and create a new password.", "راشر": "Rusher", "راشر (Rusher)": "Rusher", "راشر · رنک لجندری · ۹۲٪ تطبیق": "Rusher · Legendary · 92% Match", "رد": "Decline", "ردشده": "Declined", "ردشده (۱)": "Declined (1)", "رفتار نادرست": "Misconduct", "رقابتی": "Competitive", "رمز عبور": "Password", "رمز عبور تغییر کرد": "Password Updated", "رمز عبور جدید": "New Password", "رمز عبور جدید شما با موفقیت ثبت شد. اکنون می‌توانید وارد حساب TEAMUP خود شوید.": "Your new password has been saved. You can now sign in to your TEAMUP account.", "رمز عبور و تکرار آن یکسان نیستند.": "Passwords do not match.", "رنک": "Rank", "رنک فعلی": "Current Rank", "رنک لجندری": "Legendary Rank", "رنک لجندری · اسنایپر": "Legendary · Sniper", "رنک لجندری · اسنایپر · خاورمیانه": "Legendary · Sniper · Middle East", "رنک لجندری · تاکتیکال (IGL)": "Legendary · Tactical (IGL)", "رنک لجندری · راشر": "Legendary · Rusher", "روزهای فعال": "Active Days", "زبان رابط کاربری": "Interface Language", "زبان فارسی": "Persian", "زمان‌بندی و ارتباطات": "Schedule & Comms", "ساخت تیم جدید": "Create New Team", "ساخت حساب جدید": "Create Account", "ساعات بازی": "Play Hours", "ساعت ۲۲ آماده رنکد هستم، میکروفون هم وصله.": "Ready for ranked at 22:00, mic is connected.", "ساپورت": "Support", "ساپورت (Support)": "Support", "ساپورت · گرندمستر ۵ · ۸۸٪ تطبیق": "Support · Grand Master V · 88% Match", "سایر بازیکنان می‌توانند آماده بودن شما برای بازی را ببینند.": "Other players can see when you are ready to play.", "سبک بازی": "Playstyle", "سبک رقابتی": "Competitive", "سلام آریا، برای رنکد شبانه ساعت ۲۲ به یک اسنایپر نیاز داریم. میکروفون و دیسکورد آماده است.": "Hey Aria, we need a Sniper for nightly ranked at 22:00. Mic & Discord ready.", "شروع و تایید هویت با گوگل": "Start & Verify with Google", "شروع و ثبت‌نام — TEAMUP": "Get Started & Sign Up — TEAMUP", "شما · ۲۱:۳۵": "You · 21:35", "شناسه COD Mobile (UID)": "COD Mobile UID", "شناسه استیم": "Steam ID", "شنبه تا پنج‌شنبه": "Sat to Thu", "عالیه، من راس ۲۲ لابی رو می‌سازم و کد رو همینجا می‌فرستم.": "Awesome, I'll create the lobby at 22:00 sharp and drop the code here.", "عضو تیم Obsidian Five": "Obsidian Five Member", "فا": "FA", "فارسی": "Persian", "فارسی (RTL)": "Persian (RTL)", "فارسی / انگلیسی": "Persian / English", "فراموشی رمز عبور": "Forgot Password", "فراموشی رمز عبور — TEAMUP": "Forgot Password — TEAMUP", "فراموشی رمز عبور؟": "Forgot password?", "فعال (دیسکورد / داخل بازی)": "Active (Discord / In-Game)", "فقط آنلاین": "Online Only", "فیلتر سریع:": "Quick Filters:", "قبلاً ثبت‌نام کرده‌اید؟": "Already have an account?", "قبول": "Accept", "قبول درخواست": "Accept Request", "لجندری": "Legendary", "لجندری (Legendary)": "Legendary", "لجندری · اسنایپر": "Legendary · Sniper", "لغو درخواست": "Cancel Request", "مدیریت ترکیب تیم، نقش اعضا و دعوت هم‌تیمی جدید": "Manage team roster, member roles, and invite new teammates", "مدیریت تیم": "Manage Team", "مدیریت درخواست‌های همکاری دریافتی، ارسال‌شده، تاییدشده و ردشده": "Manage incoming, sent, accepted, and declined team requests", "مدیریت مشخصات کاربری، حریم خصوصی، اعلان‌ها، زبان و امنیت": "Manage account details, privacy, notifications, language, and security", "مرا به خاطر بسپار": "Remember me", "مرحله قبل": "Previous Step", "مرحله ۱ از ۳": "Step 1 of 3", "مرحله ۲ از ۲": "Step 2 of 2", "مرحله ۲ از ۳": "Step 2 of 3", "مستر": "Master", "مستر (Master)": "Master", "مستر ۴ · اسنایپر": "Master IV · Sniper", "مشاهده ترکیب": "View Roster", "مشاهده همه": "View All", "مشاهده پروفایل": "View Profile", "ممنون از دعوتت، الان میام لابی.": "Thanks for the invite, joining the lobby now.", "مود محبوب": "Favorite Mode", "موضوع گزارش": "Report Topic", "میکروفون": "Microphone", "میکروفون فعال": "Mic Active", "نام کاربری": "Username", "نام کاربری (Username)": "Username", "نام کاربری شما در جستجوی بازیکنان و کارت‌های تیمی نمایش داده می‌شود.": "Your username is shown in player search and team cards.", "نام کاربری و رمز": "Username & Password", "نام کاربری یا ایمیل": "Username or Email", "نسبت K/D": "K/D Ratio", "نقش": "Role", "نقش اصلی": "Primary Role", "نقش ترجیحی": "Preferred Role", "نقش مکمل": "Secondary Role", "نقشه Summit رو پیک بدیم؟": "Should we pick Summit?", "نقشه‌های محبوب": "Favorite Maps", "نمایش شمارنده پیام‌های خوانده‌نشده در نوار کناری.": "Show unread message badge in the sidebar.", "نمایش وضعیت آنلاین": "Show Online Status", "همه رنک‌ها": "All Ranks", "همه نقش‌ها": "All Roles", "هم‌خوانی زمان بازی": "Schedule Overlap", "ورود به TEAMUP": "Sign In to TEAMUP", "ورود به حساب": "Sign In", "ورود به حساب کاربری": "Sign In", "ورود به حساب — TEAMUP": "Sign In — TEAMUP", "ورود سریع با حساب گوگل": "Quick Sign In with Google", "ویرایش زمان بازی": "Edit Play Hours", "ویرایش پروفایل": "Edit Profile", "پرو (Pro)": "Pro", "پروفایل": "Profile", "پروفایل بازیکن — TEAMUP": "Player Profile — TEAMUP", "پریمیر، AWPer، انتری": "Premier, AWPer, Entry", "پس از تایید گوگل، نام کاربری گیمینگ و رمز عبور خود را تنظیم می‌کنید.": "After Google verification, you will set your gaming username and password.", "پشتیبانی از COD Mobile و Counter-Strike 2": "Supporting COD Mobile & Counter-Strike 2", "پیام‌ها": "Messages", "پیام‌ها — TEAMUP": "Messages — TEAMUP", "کد تایید ۶ رقمی": "6-Digit Verification Code", "کد ۶ رقمی ارسال‌شده به ایمیل": "Enter the 6-digit code sent to", "کشف بازیکنان": "Discover Players", "کشف بازیکنان — TEAMUP": "Discover Players — TEAMUP", "گرندمستر": "Grand Master", "گرندمستر (Grand Master)": "Grand Master", "گرندمستر ۵ · ساپورت": "Grand Master V · Support", "گروه Obsidian Five": "Obsidian Five Group", "گزارش تخلف": "Report Player", "گزارش جدید": "New Report", "گزارش خطا یا تخلف": "Report Bug / Abuse", "گزارش خطا یا رفتار نادرست": "Report Bug or Misconduct", "گزارش رفتار": "Report Behavior", "گزارش شما ثبت شد": "Report Submitted", "گوگل تایید شد (ariak.gg@gmail.com)": "Google Verified (ariak.gg@gmail.com)", "یا با نام کاربری و رمز": "or with username & password", "یافتن بازیکن مناسب": "Find Teammates", "یافتن هم‌تیمی": "Find Teammate", "۱": "1", "۱ ساعت": "1 hr", "۱ ساعت پیش": "1 hour ago", "۱۱ دقیقه پیش": "11 min ago", "۱۴ هم‌تیمی هماهنگ برای COD M با میکروفون فعال در سرور خاورمیانه آنلاین هستند.": "14 compatible COD M teammates with active mics are online in Middle East.", "۱۵ دقیقه": "15m", "۱۵ دقیقه پیش": "15 min ago", "۱۸ دقیقه پیش": "18 min ago", "۱۸:۰۰–۲۲:۰۰": "18:00–22:00", "۱۹,۲۰۰ پریمیر": "19,200 Premier", "۱۹:۰۰–۲۳:۳۰": "19:00–23:30", "۲": "2", "۲ در انتظار": "2 Pending", "۲۰:۰۰–۰۰:۰۰": "20:00–00:00", "۲۰:۱۲": "20:12", "۲۰:۳۰–۲۳:۳۰": "20:30–23:30", "۲۱:۰۰–۰۱:۰۰": "21:00–01:00", "۲۱:۴۵": "21:45", "۲۲:۰۰ تا ۰۲:۰۰": "22:00 to 02:00", "۲۲:۰۰–۰۱:۰۰": "22:00–01:00", "۲۸ بازیکن آماده": "28 Players Ready", "۳": "3", "۳ از ۵ عضو": "3 of 5 Members", "۳۰ دقیقه گذشته": "30 min ago", "۴ از ۵ آماده": "4 of 5 Ready", "۴ از ۵ عضو": "4 of 5 Members", "۴ دقیقه پیش": "4 min ago", "۴ عضو · ۳ نفر آنلاین": "4 Members · 3 Online", "۸۲٪ تطبیق": "82% Match", "۸۴٪ تطبیق": "84% Match", "۸۶٪ تطبیق": "86% Match", "۸۸٪ تطبیق": "88% Match", "۸۹٪ تطبیق": "89% Match", "۹۱٪ تطبیق": "91% Match", "۹۲٪ تطبیق": "92% Match", "۹۴٪ تطبیق": "94% Match", "AriaK یا ariak.gg@gmail.com": "AriaK or ariak.gg@gmail.com", "جستجو در گفتگوها...": "Search conversations...", "حداقل ۸ کاراکتر": "Minimum 8 characters", "رمز عبور جدید را دوباره وارد کنید": "Re-enter new password", "رمز عبور خود را وارد کنید": "Enter your password", "رمز عبور را دوباره وارد کنید": "Re-enter password", "شرح مختصر خطا یا رفتار مشاهده‌شده را بنویسید...": "Briefly describe the bug or behavior...", "مثلاً: AriaK_SNIPER": "e.g., AriaK_SNIPER", "نام کاربری، نقش یا سبک بازی...": "Username, role, or playstyle...", "پیام خود را بنویسید...": "Write a message...", "۱۲۳۴۵۶": "123456"};
+      const RM_EN = {
+        bug: ["UI layout or display issue", "Messaging or alert delivery issue", "Broken button or form behavior", "Slow or failed data loading"],
+        abuse: ["Toxic behavior or harassment in chat", "Cheating or exploiting in-game", "Spam or unwanted advertising", "Fake profile or misleading info"]
+      };
+      const RM_FA = {
+        bug: ["خطای نمایش یا چیدمان صفحه", "اختلال در ارسال پیام یا اعلان", "عملکرد نادرست دکمه یا فرم", "کندی یا خطای بارگذاری اطلاعات"],
+        abuse: ["توهین یا رفتار سمی در چت", "تقلب یا استفاده از چیت در بازی", "اسپم یا تبلیغات مزاحم", "پروفایل جعلی یا اطلاعات نادرست"]
+      };
+
+      function applyI18n(lang) {
+        const isEn = lang === 'en';
+        if (typeof RM_REASONS !== 'undefined') {
+          RM_REASONS.bug = isEn ? RM_EN.bug : RM_FA.bug;
+          RM_REASONS.abuse = isEn ? RM_EN.abuse : RM_FA.abuse;
+          const sel = document.getElementById('rm-reason');
+          if (sel) {
+            const isAbuse = document.getElementById('rm-type-abuse')?.getAttribute('aria-selected') === 'true';
+            setReportModalType(isAbuse ? 'abuse' : 'bug');
+          }
+        }
+        if (typeof REASONS !== 'undefined') {
+          REASONS.bug = isEn ? RM_EN.bug : RM_FA.bug;
+          REASONS.abuse = isEn ? RM_EN.abuse : RM_FA.abuse;
+          if (typeof setReportType === 'function') setReportType(typeof currentType !== 'undefined' ? currentType : 'bug');
+        }
+        if (!document.title.datasetOrig) document.title_orig = document.title_orig || document.title;
+        document.title = isEn ? (TEAMUP_DICT[document.title_orig] || document.title_orig) : document.title_orig;
+
+        const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+        let node;
+        while ((node = walker.nextNode())) {
+          const parent = node.parentElement;
+          if (!parent || parent.closest('script, style') || parent.classList.contains('material-symbols-outlined')) continue;
+          if (node._faText === undefined) node._faText = node.nodeValue;
+          const raw = node._faText;
+          const trimmed = raw.replace(/\s+/g, ' ').trim();
+          if (!trimmed) continue;
+          if (isEn) {
+            if (TEAMUP_DICT[trimmed]) {
+              const lead = raw.match(/^\s*/)[0];
+              const trail = raw.match(/\s*$/)[0];
+              node.nodeValue = lead + TEAMUP_DICT[trimmed] + trail;
+            }
+          } else {
+            node.nodeValue = raw;
+          }
+        }
+
+        document.querySelectorAll('[placeholder]').forEach(el => {
+          if (el._faPh === undefined) el._faPh = el.getAttribute('placeholder');
+          el.setAttribute('placeholder', isEn ? (TEAMUP_DICT[el._faPh] || el._faPh) : el._faPh);
+        });
+      }
+
+      const origSetLang = window.setLang;
+      window.setLang = function(lang) {
+        try { localStorage.setItem('teamup_lang', lang); } catch (e) {}
+        if (typeof origSetLang === 'function') {
+          origSetLang(lang);
+        } else {
+          const fa = document.getElementById('lang-fa');
+          const en = document.getElementById('lang-en');
+          document.documentElement.lang = lang === 'en' ? 'en' : 'fa';
+          document.documentElement.dir = lang === 'en' ? 'ltr' : 'rtl';
+          if (fa && en) {
+            const active = 'px-gutter-sm py-gutter-xs rounded-sm bg-surface-elevated text-on-surface transition-colors duration-state-change';
+            const idle = 'px-gutter-sm py-gutter-xs rounded-sm bg-transparent text-on-surface-secondary hover:text-on-surface transition-colors duration-state-change';
+            en.className = lang === 'en' ? active : idle;
+            fa.className = lang === 'en' ? idle : active;
+          }
+        }
+        applyI18n(lang);
+      };
+
+      const urlLang = new URLSearchParams(window.location.search).get('lang');
+      let savedLang = null;
+      try { savedLang = localStorage.getItem('teamup_lang'); } catch (e) {}
+      if (urlLang === 'en' || (!urlLang && savedLang === 'en')) {
+        window.setLang('en');
+      }
+    })();
+  </script>
+
+
+</body></html>

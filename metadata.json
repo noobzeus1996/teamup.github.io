@@ -1,0 +1,6 @@
+{
+  "name": "TEAMUP",
+  "description": "Competitive gaming teammate finder and squad coordination platform for COD Mobile and Counter-Strike 2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
